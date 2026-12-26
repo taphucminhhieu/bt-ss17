@@ -1,0 +1,1 @@
+    # print("Shop chỉ có 4 món, xin 10:", cheapest_k([120, 80, 95, 60], 10))
